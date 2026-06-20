@@ -3,7 +3,7 @@
 # 🏔️ Alborz
 
 **Named after the ancient mountain range that has stood over Iran for millennia.**
-**We build with the same intention — solid, lasting, and ours.**
+**We build with the same intention.**
 
 </div>
 
@@ -24,8 +24,7 @@ Just people who like to build and share knowledge freely.
 
 ## 📦 Projects
 
-> We're just getting started. Watch this space.
-
+> We're just getting started.
 
 ## 🤝 Get Involved
 
